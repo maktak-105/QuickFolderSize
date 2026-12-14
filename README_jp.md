@@ -17,8 +17,6 @@
 ソースをビルドしなくてよい場合は、GitHub Releases から ZIP をダウンロードしてください。
 
 - [最新の Release](https://github.com/maktak-105/QuickFolderSize/releases)
-- [v2.0.1](https://github.com/maktak-105/QuickFolderSize/releases/tag/v2.0.1)
-- [QuickFolderSize-binary.zip を直接ダウンロード](https://github.com/maktak-105/QuickFolderSize/releases/download/v2.0.1/QuickFolderSize-binary.zip)
 - [v3.2.1](https://github.com/maktak-105/QuickFolderSize/releases/tag/v3.2.1)
 - [QuickFolderSize-binary.zip を直接ダウンロード](https://github.com/maktak-105/QuickFolderSize/releases/download/v3.2.1/QuickFolderSize-binary.zip)
 
